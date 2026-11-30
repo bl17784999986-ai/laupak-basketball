@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-11-30 07:33:28 +08:00",
+    "updatedAt": "2026-11-30 12:44:01 +08:00",
     "runner": "github-actions",
     "channelsOk": [
       "espn_nba_all"
@@ -8,8 +8,8 @@
     "channelsError": [],
     "stats": {
       "addedMatches": 0,
-      "updatedOdds": 14,
-      "matchedScores": 8
+      "updatedOdds": 7,
+      "matchedScores": 15
     }
   },
   "issuesByDate": {
@@ -92,7 +92,7 @@
         "kickoffIso": "2026-11-24T08:00:00+08:00",
         "away": "开拓者",
         "home": "76人",
-        "awayRecord": "13-6",
+        "awayRecord": "14-6",
         "homeRecord": "16-5",
         "sfOpen": true,
         "oddsSf": {
@@ -231,7 +231,7 @@
         "away": "雄鹿",
         "home": "猛龙",
         "awayRecord": "3-18",
-        "homeRecord": "7-11",
+        "homeRecord": "8-11",
         "sfOpen": true,
         "oddsSf": {
           "away": 3.95,
@@ -300,7 +300,7 @@
         "away": "篮网",
         "home": "森林狼",
         "awayRecord": "5-14",
-        "homeRecord": "14-6",
+        "homeRecord": "15-6",
         "sfOpen": true,
         "oddsSf": {
           "away": 5.05,
@@ -437,8 +437,8 @@
         "kickoffIso": "2026-11-24T09:00:00+08:00",
         "away": "太阳",
         "home": "鹈鹕",
-        "awayRecord": "9-9",
-        "homeRecord": "6-14",
+        "awayRecord": "9-10",
+        "homeRecord": "6-15",
         "sfOpen": true,
         "oddsSf": {
           "away": 1.29,
@@ -506,7 +506,7 @@
         "kickoffIso": "2026-11-24T09:30:00+08:00",
         "away": "快船",
         "home": "火箭",
-        "awayRecord": "4-14",
+        "awayRecord": "4-15",
         "homeRecord": "15-5",
         "sfOpen": false,
         "oddsSf": {
@@ -576,7 +576,7 @@
         "away": "马刺",
         "home": "国王",
         "awayRecord": "17-4",
-        "homeRecord": "2-16",
+        "homeRecord": "2-17",
         "sfOpen": false,
         "oddsSf": {
           "away": null,
@@ -644,7 +644,7 @@
         "kickoffIso": "2026-11-24T11:00:00+08:00",
         "away": "爵士",
         "home": "湖人",
-        "awayRecord": "3-17",
+        "awayRecord": "4-17",
         "homeRecord": "16-4",
         "sfOpen": false,
         "oddsSf": {
@@ -1060,8 +1060,8 @@
         "kickoffIso": "2026-11-25T08:00:00+08:00",
         "away": "活塞",
         "home": "魔术",
-        "awayRecord": "12-6",
-        "homeRecord": "8-10",
+        "awayRecord": "12-7",
+        "homeRecord": "9-10",
         "sfOpen": true,
         "oddsSf": {
           "away": 1.55,
@@ -1199,7 +1199,7 @@
         "away": "独行侠",
         "home": "掘金",
         "awayRecord": "12-7",
-        "homeRecord": "11-6",
+        "homeRecord": "11-7",
         "sfOpen": true,
         "oddsSf": {
           "away": 1.78,
@@ -1408,7 +1408,7 @@
         "away": "骑士",
         "home": "尼克斯",
         "awayRecord": "9-11",
-        "homeRecord": "12-7",
+        "homeRecord": "12-8",
         "sfOpen": true,
         "oddsSf": {
           "away": 2.56,
@@ -1476,7 +1476,7 @@
         "kickoffIso": "2026-11-26T08:30:00+08:00",
         "away": "森林狼",
         "home": "雷霆",
-        "awayRecord": "14-6",
+        "awayRecord": "15-6",
         "homeRecord": "10-10",
         "sfOpen": true,
         "oddsSf": {
@@ -1545,7 +1545,7 @@
         "kickoffIso": "2026-11-26T09:00:00+08:00",
         "away": "快船",
         "home": "灰熊",
-        "awayRecord": "4-14",
+        "awayRecord": "4-15",
         "homeRecord": "15-6",
         "sfOpen": true,
         "oddsSf": {
@@ -1683,7 +1683,7 @@
         "kickoffIso": "2026-11-26T09:30:00+08:00",
         "away": "太阳",
         "home": "火箭",
-        "awayRecord": "9-9",
+        "awayRecord": "9-10",
         "homeRecord": "15-5",
         "sfOpen": true,
         "oddsSf": {
@@ -1752,8 +1752,8 @@
         "kickoffIso": "2026-11-26T11:00:00+08:00",
         "away": "国王",
         "home": "勇士",
-        "awayRecord": "2-16",
-        "homeRecord": "10-9",
+        "awayRecord": "2-17",
+        "homeRecord": "11-9",
         "sfOpen": true,
         "oddsSf": {
           "away": 1.78,
@@ -1822,7 +1822,7 @@
         "away": "马刺",
         "home": "开拓者",
         "awayRecord": "17-4",
-        "homeRecord": "13-6",
+        "homeRecord": "14-6",
         "sfOpen": true,
         "oddsSf": {
           "away": 1.78,
@@ -1893,7 +1893,7 @@
         "away": "热火",
         "home": "尼克斯",
         "awayRecord": "12-7",
-        "homeRecord": "12-7",
+        "homeRecord": "12-8",
         "sfOpen": true,
         "oddsSf": {
           "away": 2.34,
@@ -1962,7 +1962,7 @@
         "away": "雄鹿",
         "home": "活塞",
         "awayRecord": "3-18",
-        "homeRecord": "12-6",
+        "homeRecord": "12-7",
         "sfOpen": true,
         "oddsSf": {
           "away": 4.35,
@@ -2100,7 +2100,7 @@
         "away": "篮网",
         "home": "猛龙",
         "awayRecord": "5-14",
-        "homeRecord": "7-11",
+        "homeRecord": "8-11",
         "sfOpen": true,
         "oddsSf": {
           "away": 4.35,
@@ -2168,7 +2168,7 @@
         "kickoffIso": "2026-11-28T09:00:00+08:00",
         "away": "老鹰",
         "home": "凯尔特人",
-        "awayRecord": "12-6",
+        "awayRecord": "13-6",
         "homeRecord": "12-8",
         "sfOpen": true,
         "oddsSf": {
@@ -2238,7 +2238,7 @@
         "away": "灰熊",
         "home": "森林狼",
         "awayRecord": "15-6",
-        "homeRecord": "14-6",
+        "homeRecord": "15-6",
         "sfOpen": true,
         "oddsSf": {
           "away": 2.15,
@@ -2307,7 +2307,7 @@
         "away": "独行侠",
         "home": "太阳",
         "awayRecord": "12-7",
-        "homeRecord": "9-9",
+        "homeRecord": "9-10",
         "sfOpen": true,
         "oddsSf": {
           "away": 1.78,
@@ -2444,8 +2444,8 @@
         "kickoffIso": "2026-11-28T10:30:00+08:00",
         "away": "掘金",
         "home": "爵士",
-        "awayRecord": "11-6",
-        "homeRecord": "3-17",
+        "awayRecord": "11-7",
+        "homeRecord": "4-17",
         "sfOpen": true,
         "oddsSf": {
           "away": 1.78,
@@ -2513,8 +2513,8 @@
         "kickoffIso": "2026-11-28T10:30:00+08:00",
         "away": "鹈鹕",
         "home": "快船",
-        "awayRecord": "6-14",
-        "homeRecord": "4-14",
+        "awayRecord": "6-15",
+        "homeRecord": "4-15",
         "sfOpen": true,
         "oddsSf": {
           "away": 1.78,
@@ -2582,8 +2582,8 @@
         "kickoffIso": "2026-11-28T10:30:00+08:00",
         "away": "勇士",
         "home": "开拓者",
-        "awayRecord": "10-9",
-        "homeRecord": "13-6",
+        "awayRecord": "11-9",
+        "homeRecord": "14-6",
         "sfOpen": true,
         "oddsSf": {
           "away": 1.78,
@@ -2653,7 +2653,7 @@
         "kickoffIso": "2026-11-29T06:00:00+08:00",
         "away": "魔术",
         "home": "奇才",
-        "awayRecord": "8-10",
+        "awayRecord": "9-10",
         "homeRecord": "7-13",
         "sfOpen": true,
         "oddsSf": {
@@ -3207,8 +3207,8 @@
         "kickoffIso": "2026-11-30T06:00:00+08:00",
         "away": "太阳",
         "home": "爵士",
-        "awayRecord": "9-9",
-        "homeRecord": "3-17",
+        "awayRecord": "9-10",
+        "homeRecord": "4-17",
         "sfOpen": true,
         "oddsSf": {
           "away": 1.78,
@@ -3276,8 +3276,8 @@
         "kickoffIso": "2026-11-30T07:00:00+08:00",
         "away": "魔术",
         "home": "活塞",
-        "awayRecord": "8-10",
-        "homeRecord": "12-6",
+        "awayRecord": "9-10",
+        "homeRecord": "12-7",
         "sfOpen": true,
         "oddsSf": {
           "away": 1.78,
@@ -3345,8 +3345,8 @@
         "kickoffIso": "2026-11-30T07:00:00+08:00",
         "away": "老鹰",
         "home": "尼克斯",
-        "awayRecord": "12-6",
-        "homeRecord": "12-7",
+        "awayRecord": "13-6",
+        "homeRecord": "12-8",
         "sfOpen": true,
         "oddsSf": {
           "away": 1.78,
@@ -3414,8 +3414,8 @@
         "kickoffIso": "2026-11-30T07:00:00+08:00",
         "away": "掘金",
         "home": "猛龙",
-        "awayRecord": "11-6",
-        "homeRecord": "7-11",
+        "awayRecord": "11-7",
+        "homeRecord": "8-11",
         "sfOpen": true,
         "oddsSf": {
           "away": 1.78,
@@ -3483,8 +3483,8 @@
         "kickoffIso": "2026-11-30T07:00:00+08:00",
         "away": "鹈鹕",
         "home": "开拓者",
-        "awayRecord": "6-14",
-        "homeRecord": "13-6",
+        "awayRecord": "6-15",
+        "homeRecord": "14-6",
         "sfOpen": true,
         "oddsSf": {
           "away": 1.78,
@@ -3552,8 +3552,8 @@
         "kickoffIso": "2026-11-30T09:30:00+08:00",
         "away": "快船",
         "home": "勇士",
-        "awayRecord": "4-14",
-        "homeRecord": "10-9",
+        "awayRecord": "4-15",
+        "homeRecord": "11-9",
         "sfOpen": true,
         "oddsSf": {
           "away": 2.34,
@@ -3621,8 +3621,8 @@
         "kickoffIso": "2026-11-30T10:00:00+08:00",
         "away": "森林狼",
         "home": "国王",
-        "awayRecord": "14-6",
-        "homeRecord": "2-16",
+        "awayRecord": "15-6",
+        "homeRecord": "2-17",
         "sfOpen": true,
         "oddsSf": {
           "away": 1.12,
@@ -3696,37 +3696,37 @@
         "homeRecord": "4-14",
         "sfOpen": true,
         "oddsSf": {
-          "away": 1.78,
-          "home": 1.78
+          "away": 2.34,
+          "home": 1.44
         },
         "initSpread": 0.0,
-        "spread": 0.0,
+        "spread": -3.5,
         "oddsSpread": {
           "away": 1.7,
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 222.5,
+        "total": 214.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
         },
         "sfcOdds": {
           "away": [
-            5.11,
-            6.27,
-            9.26,
-            16.49,
-            35.38,
-            63.92
+            5.78,
+            8.08,
+            13.6,
+            27.59,
+            67.42,
+            99.0
           ],
           "home": [
-            5.11,
-            6.27,
-            9.26,
-            16.49,
-            35.38,
-            63.92
+            4.94,
+            5.33,
+            6.91,
+            10.8,
+            20.34,
+            30.5
           ]
         },
         "awayForm": [
@@ -3761,41 +3761,41 @@
         "kickoffIso": "2026-12-01T08:00:00+08:00",
         "away": "掘金",
         "home": "活塞",
-        "awayRecord": "11-6",
-        "homeRecord": "12-6",
+        "awayRecord": "11-7",
+        "homeRecord": "12-7",
         "sfOpen": true,
         "oddsSf": {
-          "away": 1.78,
-          "home": 1.78
+          "away": 1.99,
+          "home": 1.61
         },
         "initSpread": 0.0,
-        "spread": 0.0,
+        "spread": -1.5,
         "oddsSpread": {
           "away": 1.7,
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 222.5,
+        "total": 216.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
         },
         "sfcOdds": {
           "away": [
-            5.11,
-            6.27,
-            9.26,
-            16.49,
-            35.38,
-            63.92
+            5.33,
+            6.91,
+            10.8,
+            20.34,
+            46.12,
+            90.03
           ],
           "home": [
-            5.11,
-            6.27,
-            9.26,
-            16.49,
-            35.38,
-            63.92
+            4.98,
+            5.78,
+            8.08,
+            13.6,
+            27.59,
+            46.08
           ]
         },
         "awayForm": [
@@ -3834,37 +3834,37 @@
         "homeRecord": "5-14",
         "sfOpen": true,
         "oddsSf": {
-          "away": 1.78,
-          "home": 1.78
+          "away": 1.16,
+          "home": 3.87
         },
         "initSpread": 0.0,
-        "spread": 0.0,
+        "spread": 8.5,
         "oddsSpread": {
           "away": 1.7,
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 222.5,
+        "total": 224.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
         },
         "sfcOdds": {
           "away": [
-            5.11,
-            6.27,
-            9.26,
-            16.49,
-            35.38,
-            63.92
+            5.53,
+            4.94,
+            5.33,
+            6.91,
+            10.8,
+            12.2
           ],
           "home": [
-            5.11,
-            6.27,
-            9.26,
-            16.49,
-            35.38,
-            63.92
+            8.08,
+            13.6,
+            27.59,
+            67.42,
+            99.0,
+            99.0
           ]
         },
         "awayForm": [
@@ -3903,37 +3903,37 @@
         "homeRecord": "15-5",
         "sfOpen": true,
         "oddsSf": {
-          "away": 1.78,
-          "home": 1.78
+          "away": 3.46,
+          "home": 1.2
         },
         "initSpread": 0.0,
-        "spread": 0.0,
+        "spread": -7.5,
         "oddsSpread": {
           "away": 1.7,
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 222.5,
+        "total": 223.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
         },
         "sfcOdds": {
           "away": [
-            5.11,
-            6.27,
-            9.26,
-            16.49,
-            35.38,
-            63.92
+            7.44,
+            12.08,
+            23.6,
+            55.56,
+            99.0,
+            99.0
           ],
           "home": [
-            5.11,
-            6.27,
-            9.26,
-            16.49,
-            35.38,
-            63.92
+            5.33,
+            4.94,
+            5.53,
+            7.44,
+            12.08,
+            14.46
           ]
         },
         "awayForm": [
@@ -4106,8 +4106,8 @@
         "kickoffIso": "2026-12-01T11:00:00+08:00",
         "away": "鹈鹕",
         "home": "国王",
-        "awayRecord": "6-14",
-        "homeRecord": "2-16",
+        "awayRecord": "6-15",
+        "homeRecord": "2-17",
         "sfOpen": true,
         "oddsSf": {
           "away": 1.78,
@@ -4332,6 +4332,34 @@
     "espn_20261129_303": {
       "awayPts": 105,
       "homePts": 126
+    },
+    "espn_20261129_304": {
+      "awayPts": 105,
+      "homePts": 112
+    },
+    "espn_20261129_305": {
+      "awayPts": 108,
+      "homePts": 101
+    },
+    "espn_20261129_306": {
+      "awayPts": 132,
+      "homePts": 108
+    },
+    "espn_20261129_307": {
+      "awayPts": 105,
+      "homePts": 118
+    },
+    "espn_20261129_308": {
+      "awayPts": 109,
+      "homePts": 112
+    },
+    "espn_20261129_309": {
+      "awayPts": 103,
+      "homePts": 105
+    },
+    "espn_20261129_310": {
+      "awayPts": 116,
+      "homePts": 98
     }
   }
 }
