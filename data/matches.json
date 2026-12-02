@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-02 20:10:33 +08:00",
+    "updatedAt": "2026-12-03 00:05:05 +08:00",
     "runner": "github-actions",
     "channelsOk": [
       "espn_nba_all"
@@ -4735,11 +4735,11 @@
         "homeRecord": "13-7",
         "sfOpen": true,
         "oddsSf": {
-          "away": 3.46,
-          "home": 1.2
+          "away": 3.11,
+          "home": 1.25
         },
         "initSpread": 0.0,
-        "spread": -7.5,
+        "spread": -6.5,
         "oddsSpread": {
           "away": 1.7,
           "home": 1.7
@@ -4752,20 +4752,20 @@
         },
         "sfcOdds": {
           "away": [
-            7.44,
-            12.08,
-            23.6,
-            55.56,
+            6.91,
+            10.8,
+            20.34,
+            46.12,
             99.0,
             99.0
           ],
           "home": [
-            5.33,
-            4.94,
-            5.53,
-            7.44,
-            12.08,
-            14.46
+            5.17,
+            4.98,
+            5.78,
+            8.08,
+            13.6,
+            17.26
           ]
         },
         "awayForm": [
@@ -4814,7 +4814,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 226.5,
+        "total": 227.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -4871,39 +4871,39 @@
         "home": "凯尔特人",
         "awayRecord": "5-14",
         "homeRecord": "13-8",
-        "sfOpen": true,
+        "sfOpen": false,
         "oddsSf": {
-          "away": 5.61,
-          "home": 1.06
+          "away": null,
+          "home": null
         },
         "initSpread": 0.0,
-        "spread": -11.5,
+        "spread": -12.5,
         "oddsSpread": {
           "away": 1.7,
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 206.5,
+        "total": 204.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
         },
         "sfcOdds": {
           "away": [
-            10.8,
-            20.34,
-            46.12,
+            12.08,
+            23.6,
+            55.56,
             99.0,
             99.0,
             99.0
           ],
           "home": [
-            6.46,
-            5.17,
-            4.98,
-            5.78,
-            8.08,
-            7.61
+            6.91,
+            5.33,
+            4.94,
+            5.53,
+            7.44,
+            6.58
           ]
         },
         "awayForm": [
@@ -4952,7 +4952,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 218.5,
+        "total": 219.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -5011,11 +5011,11 @@
         "homeRecord": "4-18",
         "sfOpen": true,
         "oddsSf": {
-          "away": 1.16,
-          "home": 3.87
+          "away": 1.2,
+          "home": 3.46
         },
         "initSpread": 0.0,
-        "spread": 8.5,
+        "spread": 7.5,
         "oddsSpread": {
           "away": 1.7,
           "home": 1.7
@@ -5028,18 +5028,18 @@
         },
         "sfcOdds": {
           "away": [
-            5.53,
-            4.94,
             5.33,
-            6.91,
-            10.8,
-            12.2
+            4.94,
+            5.53,
+            7.44,
+            12.08,
+            14.46
           ],
           "home": [
-            8.08,
-            13.6,
-            27.59,
-            67.42,
+            7.44,
+            12.08,
+            23.6,
+            55.56,
             99.0,
             99.0
           ]
@@ -5090,7 +5090,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 228.5,
+        "total": 229.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -5159,7 +5159,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 221.5,
+        "total": 222.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -5218,37 +5218,37 @@
         "homeRecord": "13-7",
         "sfOpen": true,
         "oddsSf": {
-          "away": 3.11,
-          "home": 1.25
+          "away": 2.81,
+          "home": 1.3
         },
         "initSpread": 0.0,
-        "spread": -6.5,
+        "spread": -5.5,
         "oddsSpread": {
           "away": 1.7,
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 229.5,
+        "total": 227.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
         },
         "sfcOdds": {
           "away": [
-            6.91,
-            10.8,
-            20.34,
-            46.12,
+            6.46,
+            9.73,
+            17.65,
+            38.58,
             99.0,
             99.0
           ],
           "home": [
-            5.17,
-            4.98,
-            5.78,
-            8.08,
-            13.6,
-            17.26
+            5.06,
+            5.06,
+            6.09,
+            8.83,
+            15.44,
+            20.73
           ]
         },
         "awayForm": [
@@ -5297,7 +5297,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 215.5,
+        "total": 214.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -5356,37 +5356,37 @@
         "homeRecord": "9-11",
         "sfOpen": true,
         "oddsSf": {
-          "away": 4.93,
-          "home": 1.09
+          "away": 4.35,
+          "home": 1.12
         },
         "initSpread": 0.0,
-        "spread": -10.5,
+        "spread": -9.5,
         "oddsSpread": {
           "away": 1.7,
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 223.5,
+        "total": 222.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
         },
         "sfcOdds": {
           "away": [
-            9.73,
-            17.65,
-            38.58,
-            99.0,
+            8.83,
+            15.44,
+            32.5,
+            82.43,
             99.0,
             99.0
           ],
           "home": [
-            6.09,
-            5.06,
-            5.06,
-            6.09,
-            8.83,
-            8.85
+            5.78,
+            4.98,
+            5.17,
+            6.46,
+            9.73,
+            10.36
           ]
         },
         "awayForm": [
@@ -5435,7 +5435,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 216.5,
+        "total": 213.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
