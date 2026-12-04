@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-04 22:56:34 +08:00",
+    "updatedAt": "2026-12-05 07:46:11 +08:00",
     "runner": "github-actions",
     "channelsOk": [
       "espn_nba_all"
@@ -5715,7 +5715,7 @@
           "home": 1.7
         },
         "initTotal": 227.5,
-        "total": 226.5,
+        "total": 225.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -5845,36 +5845,36 @@
         "homeRecord": "14-7",
         "sfOpen": true,
         "oddsSf": {
-          "away": 1.52,
-          "home": 2.15
+          "away": 1.36,
+          "home": 2.56
         },
         "initSpread": 2.5,
-        "spread": 2.5,
+        "spread": 4.5,
         "oddsSpread": {
           "away": 1.7,
           "home": 1.7
         },
         "initTotal": 207.5,
-        "total": 207.5,
+        "total": 206.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
         },
         "sfcOdds": {
           "away": [
-            4.94,
-            5.53,
-            7.44,
-            12.08,
-            23.6,
-            37.36
+            4.98,
+            5.17,
+            6.46,
+            9.73,
+            17.65,
+            25.06
           ],
           "home": [
-            5.53,
-            7.44,
-            12.08,
-            23.6,
-            55.56,
+            6.09,
+            8.83,
+            15.44,
+            32.5,
+            82.43,
             99.0
           ]
         },
@@ -5914,11 +5914,11 @@
         "homeRecord": "15-7",
         "sfOpen": true,
         "oddsSf": {
-          "away": 2.56,
-          "home": 1.36
+          "away": 2.81,
+          "home": 1.3
         },
         "initSpread": -4.5,
-        "spread": -4.5,
+        "spread": -5.5,
         "oddsSpread": {
           "away": 1.7,
           "home": 1.7
@@ -5931,20 +5931,20 @@
         },
         "sfcOdds": {
           "away": [
-            6.09,
-            8.83,
-            15.44,
-            32.5,
-            82.43,
-            99.0
-          ],
-          "home": [
-            4.98,
-            5.17,
             6.46,
             9.73,
             17.65,
-            25.06
+            38.58,
+            99.0,
+            99.0
+          ],
+          "home": [
+            5.06,
+            5.06,
+            6.09,
+            8.83,
+            15.44,
+            20.73
           ]
         },
         "awayForm": [
