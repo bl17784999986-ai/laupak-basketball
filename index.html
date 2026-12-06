@@ -1295,9 +1295,14 @@
       };
     }
 
+    function hasMatchStarted(m) {
+      if (!m || !m.kickoffIso) return true;
+      return (Date.now() - new Date(m.kickoffIso).getTime()) >= -15 * 60000;
+    }
+
     function getMatchLiveStatus(m) {
       const res = matchResults[m.id];
-      if (res && res.awayPts !== '' && res.homePts !== '') {
+      if (res && res.awayPts !== '' && res.homePts !== '' && hasMatchStarted(m)) {
         return {
           text: `已完场 ${res.awayPts}:${res.homePts}`,
           cls: 'text-emerald-400 font-bold',
@@ -2461,7 +2466,7 @@
       const items = matches.map(m => {
         const a = computeAnalysis(m);
         const res = matchResults[m.id];
-        const hasRes = res && res.awayPts !== '' && res.homePts !== '' && res.awayPts !== undefined && res.homePts !== undefined;
+        const hasRes = res && res.awayPts !== '' && res.homePts !== '' && res.awayPts !== undefined && res.homePts !== undefined && hasMatchStarted(m);
         const predSf = a.favoredSide === 'home' ? '主胜' : '客胜';
         const predSpreadHome = a.probHomeSpread >= a.probAwaySpread;
         const spTxt = m.spread > 0 ? `+${m.spread}` : `${m.spread}`;
@@ -2796,7 +2801,7 @@
       const blocks = matches.map((m, idx) => {
         const a = computeAnalysis(m);
         const res = matchResults[m.id];
-        const hasRes = res && res.awayPts !== '' && res.homePts !== '' && res.awayPts !== undefined && res.homePts !== undefined;
+        const hasRes = res && res.awayPts !== '' && res.homePts !== '' && res.awayPts !== undefined && res.homePts !== undefined && hasMatchStarted(m);
         const predSf = a.favoredSide === 'home' ? '主胜' : '客胜';
         const predSpreadHome = a.probHomeSpread >= a.probAwaySpread;
         const spTxt = m.spread > 0 ? `+${m.spread}` : `${m.spread}`;
@@ -2897,12 +2902,17 @@
         Object.keys(payload.issuesByDate).forEach(dStr => {
           const incList = payload.issuesByDate[dStr] || [];
           if (!issuesByDate[dStr]) issuesByDate[dStr] = [];
+          const dCompact = dStr.replace(/-/g, '');
           incList.forEach(inc => {
-            const idx = issuesByDate[dStr].findIndex(m => m.id === inc.id || (m.away === inc.away && m.home === inc.home));
+            const normInc = { ...inc };
+            if (normInc.id && /^live_周/.test(normInc.id)) {
+              normInc.id = `live_${dCompact}_${normInc.id.slice(5)}`;
+            }
+            const idx = issuesByDate[dStr].findIndex(m => m.id === normInc.id || (m.away === normInc.away && m.home === normInc.home));
             if (idx >= 0) {
-              issuesByDate[dStr][idx] = { ...issuesByDate[dStr][idx], ...inc };
+              issuesByDate[dStr][idx] = { ...issuesByDate[dStr][idx], ...normInc };
             } else {
-              issuesByDate[dStr].push(inc);
+              issuesByDate[dStr].push(normInc);
             }
             updatedMatches++;
           });
@@ -2960,17 +2970,24 @@
       let extraScores = 0;
       if (Array.isArray(data.rawResults) && data.rawResults.length) {
         const allStored = Object.values(issuesByDate).flat();
+        const normTeam = s => String(s || '').replace(/[\s\(\)（）\[\]【】]/g, '');
+        const teamEq = (a, b) => {
+          const x = normTeam(a), y = normTeam(b);
+          if (!x || !y) return false;
+          return x === y || (x.length >= 2 && y.length >= 2 && (x.includes(y) || y.includes(x)));
+        };
         data.rawResults.forEach(rr => {
           if (rr.awayPts === undefined || rr.homePts === undefined) return;
-          const mObj = allStored.find(m =>
-            (rr.code && m.code.replace(/\s+/g, '') === rr.code.replace(/\s+/g, '')) ||
-            (m.away === rr.away && m.home === rr.home)
-          );
-          if (mObj) {
-            matchResults[mObj.id] = { awayPts: rr.awayPts, homePts: rr.homePts };
-            settleReviewLegsFromScore(mObj, rr.awayPts, rr.homePts);
-            extraScores++;
-          }
+          allStored.forEach(m => {
+            if (!hasMatchStarted(m)) return;
+            const teamMatch = Boolean(rr.away && rr.home && teamEq(m.away, rr.away) && teamEq(m.home, rr.home));
+            const codeOnlyMatch = Boolean(!rr.away && !rr.home && rr.code && m.code.replace(/\s+/g, '') === rr.code.replace(/\s+/g, ''));
+            if (teamMatch || codeOnlyMatch) {
+              matchResults[m.id] = { awayPts: rr.awayPts, homePts: rr.homePts };
+              settleReviewLegsFromScore(m, rr.awayPts, rr.homePts);
+              extraScores++;
+            }
+          });
         });
         if (extraScores > 0) {
           saveMatchResults();
@@ -3401,6 +3418,29 @@
     }
     setInterval(updateClock, 1000);
     updateClock();
+
+    // 一次性清理/升级历史缓存中不带日期的 live_周X ID，避免跨周同星期编号串赛果
+    (function migrateLegacyIds() {
+      let changed = false;
+      Object.keys(issuesByDate).forEach(dStr => {
+        const dCompact = dStr.replace(/-/g, '');
+        (issuesByDate[dStr] || []).forEach(m => {
+          if (m && m.id && /^live_周/.test(m.id)) {
+            const oldId = m.id;
+            const newId = `live_${dCompact}_${oldId.slice(5)}`;
+            m.id = newId;
+            if (matchResults[oldId] && hasMatchStarted(m) && !matchResults[newId]) {
+              matchResults[newId] = matchResults[oldId];
+            }
+            changed = true;
+          }
+        });
+      });
+      if (changed) {
+        saveIssuesByDate();
+        saveMatchResults();
+      }
+    })();
 
     // Initial Boot
     renderLeagueFilters();
