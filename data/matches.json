@@ -1,14 +1,14 @@
 {
   "meta": {
-    "updatedAt": "2026-12-09 16:27:40 +08:00",
+    "updatedAt": "2026-12-09 19:40:43 +08:00",
     "runner": "github-actions",
     "channelsOk": [
       "espn_nba_all"
     ],
     "channelsError": [],
     "stats": {
-      "addedMatches": 13,
-      "updatedOdds": 0,
+      "addedMatches": 0,
+      "updatedOdds": 13,
       "matchedScores": 2
     }
   },
