@@ -1,15 +1,15 @@
 {
   "meta": {
-    "updatedAt": "2026-12-10 07:51:33 +08:00",
+    "updatedAt": "2026-12-10 13:10:23 +08:00",
     "runner": "github-actions",
     "channelsOk": [
       "espn_nba_all"
     ],
     "channelsError": [],
     "stats": {
-      "addedMatches": 0,
+      "addedMatches": 1,
       "updatedOdds": 13,
-      "matchedScores": 2
+      "matchedScores": 0
     }
   },
   "issuesByDate": {
@@ -6967,7 +6967,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 221.5,
+        "total": 220.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -7243,7 +7243,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 237.5,
+        "total": 235.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -7450,7 +7450,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 221.5,
+        "total": 220.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -7509,37 +7509,37 @@
         "homeRecord": "12-10",
         "sfOpen": true,
         "oddsSf": {
-          "away": 1.78,
-          "home": 1.78
+          "away": 1.61,
+          "home": 1.99
         },
         "initSpread": 0.0,
-        "spread": 0.0,
+        "spread": 1.5,
         "oddsSpread": {
           "away": 1.7,
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 222.5,
+        "total": 231.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
         },
         "sfcOdds": {
           "away": [
-            5.11,
-            6.27,
-            9.26,
-            16.49,
-            35.38,
-            63.92
+            4.98,
+            5.78,
+            8.08,
+            13.6,
+            27.59,
+            46.08
           ],
           "home": [
-            5.11,
-            6.27,
-            9.26,
-            16.49,
-            35.38,
-            63.92
+            5.33,
+            6.91,
+            10.8,
+            20.34,
+            46.12,
+            90.03
           ]
         },
         "awayForm": [
@@ -7578,11 +7578,11 @@
         "homeRecord": "18-5",
         "sfOpen": true,
         "oddsSf": {
-          "away": 1.78,
-          "home": 1.78
+          "away": 3.11,
+          "home": 1.25
         },
         "initSpread": 0.0,
-        "spread": 0.0,
+        "spread": -6.5,
         "oddsSpread": {
           "away": 1.7,
           "home": 1.7
@@ -7595,20 +7595,20 @@
         },
         "sfcOdds": {
           "away": [
-            5.11,
-            6.27,
-            9.26,
-            16.49,
-            35.38,
-            63.92
+            6.91,
+            10.8,
+            20.34,
+            46.12,
+            99.0,
+            99.0
           ],
           "home": [
-            5.11,
-            6.27,
-            9.26,
-            16.49,
-            35.38,
-            63.92
+            5.17,
+            4.98,
+            5.78,
+            8.08,
+            13.6,
+            17.26
           ]
         },
         "awayForm": [
@@ -7647,37 +7647,37 @@
         "homeRecord": "2-20",
         "sfOpen": true,
         "oddsSf": {
-          "away": 1.78,
-          "home": 1.78
+          "away": 1.12,
+          "home": 4.35
         },
         "initSpread": 0.0,
-        "spread": 0.0,
+        "spread": 9.5,
         "oddsSpread": {
           "away": 1.7,
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 222.5,
+        "total": 217.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
         },
         "sfcOdds": {
           "away": [
-            5.11,
-            6.27,
-            9.26,
-            16.49,
-            35.38,
-            63.92
+            5.78,
+            4.98,
+            5.17,
+            6.46,
+            9.73,
+            10.36
           ],
           "home": [
-            5.11,
-            6.27,
-            9.26,
-            16.49,
-            35.38,
-            63.92
+            8.83,
+            15.44,
+            32.5,
+            82.43,
+            99.0,
+            99.0
           ]
         },
         "awayForm": [
@@ -7716,35 +7716,35 @@
         "homeRecord": "5-17",
         "sfOpen": true,
         "oddsSf": {
-          "away": 1.12,
-          "home": 4.35
+          "away": 1.16,
+          "home": 3.87
         },
         "initSpread": 9.5,
-        "spread": 9.5,
+        "spread": 8.5,
         "oddsSpread": {
           "away": 1.7,
           "home": 1.7
         },
         "initTotal": 220.5,
-        "total": 222.5,
+        "total": 221.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
         },
         "sfcOdds": {
           "away": [
-            5.78,
-            4.98,
-            5.17,
-            6.46,
-            9.73,
-            10.36
+            5.53,
+            4.94,
+            5.33,
+            6.91,
+            10.8,
+            12.2
           ],
           "home": [
-            8.83,
-            15.44,
-            32.5,
-            82.43,
+            8.08,
+            13.6,
+            27.59,
+            67.42,
             99.0,
             99.0
           ]
@@ -7771,6 +7771,77 @@
         "awayMotiv": 78,
         "homeMotiv": 72,
         "motivationNote": "GitHub Actions 自动同步：主让 +9.5，预设总分 220.5。"
+      }
+    ],
+    "2026-12-11": [
+      {
+        "id": "espn_20261211_301",
+        "code": "周五 301",
+        "league": "NBA",
+        "group": "常规赛",
+        "kickoff": "12-12 09:00",
+        "kickoffIso": "2026-12-12T09:00:00+08:00",
+        "away": "马刺",
+        "home": "凯尔特人",
+        "awayRecord": "--",
+        "homeRecord": "--",
+        "sfOpen": true,
+        "oddsSf": {
+          "away": 1.52,
+          "home": 2.15
+        },
+        "initSpread": 2.5,
+        "spread": 2.5,
+        "oddsSpread": {
+          "away": 1.7,
+          "home": 1.7
+        },
+        "initTotal": 211.5,
+        "total": 211.5,
+        "oddsTotal": {
+          "over": 1.7,
+          "under": 1.7
+        },
+        "sfcOdds": {
+          "away": [
+            4.94,
+            5.53,
+            7.44,
+            12.08,
+            23.6,
+            37.36
+          ],
+          "home": [
+            5.53,
+            7.44,
+            12.08,
+            23.6,
+            55.56,
+            99.0
+          ]
+        },
+        "awayForm": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "W"
+        ],
+        "homeForm": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "L"
+        ],
+        "awayStats": "马刺（赛季 --），已自动接入最新让分与大小分盘口。",
+        "homeStats": "凯尔特人（赛季 --），已自动接入最新让分与大小分盘口。",
+        "awayInjuries": "请关注赛前 30 分钟官方伤病报告更新。",
+        "homeInjuries": "请关注赛前 30 分钟官方伤病报告更新。",
+        "h2h": "马刺(客) VS 凯尔特人(主)：主让 +2.5 / 预设总分 211.5。",
+        "awayMotiv": 78,
+        "homeMotiv": 72,
+        "motivationNote": "GitHub Actions 自动同步：主让 +2.5，预设总分 211.5。"
       }
     ]
   },
