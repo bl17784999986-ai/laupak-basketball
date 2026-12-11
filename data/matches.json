@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-11 19:31:18 +08:00",
+    "updatedAt": "2026-12-11 23:24:03 +08:00",
     "runner": "github-actions",
     "channelsOk": [
       "espn_nba_all"
@@ -7797,7 +7797,7 @@
           "home": 1.7
         },
         "initTotal": 211.5,
-        "total": 213.5,
+        "total": 214.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
