@@ -1,14 +1,14 @@
 {
   "meta": {
-    "updatedAt": "2026-12-13 13:30:54 +08:00",
+    "updatedAt": "2026-12-13 16:31:24 +08:00",
     "runner": "github-actions",
     "channelsOk": [
       "espn_nba_all"
     ],
     "channelsError": [],
     "stats": {
-      "addedMatches": 11,
-      "updatedOdds": 6,
+      "addedMatches": 0,
+      "updatedOdds": 17,
       "matchedScores": 9
     }
   },
@@ -8698,7 +8698,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 221.5,
+        "total": 222.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -8767,7 +8767,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 230.5,
+        "total": 231.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
