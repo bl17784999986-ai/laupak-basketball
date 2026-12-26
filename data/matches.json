@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-27 00:10:49 +08:00",
+    "updatedAt": "2026-12-27 02:35:19 +08:00",
     "runner": "github-actions",
     "channelsOk": [
       "espn_nba_all"
@@ -14922,11 +14922,11 @@
         "homeRecord": "11-20",
         "sfOpen": true,
         "oddsSf": {
-          "away": 1.25,
-          "home": 3.11
+          "away": 1.78,
+          "home": 1.78
         },
         "initSpread": 0.0,
-        "spread": 6.5,
+        "spread": 0.0,
         "oddsSpread": {
           "away": 1.7,
           "home": 1.7
@@ -14939,20 +14939,20 @@
         },
         "sfcOdds": {
           "away": [
-            5.17,
-            4.98,
-            5.78,
-            8.08,
-            13.6,
-            17.26
+            5.11,
+            6.27,
+            9.26,
+            16.49,
+            35.38,
+            63.92
           ],
           "home": [
-            6.91,
-            10.8,
-            20.34,
-            46.12,
-            99.0,
-            99.0
+            5.11,
+            6.27,
+            9.26,
+            16.49,
+            35.38,
+            63.92
           ]
         },
         "awayForm": [
@@ -15001,7 +15001,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 213.5,
+        "total": 211.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -15070,7 +15070,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 233.5,
+        "total": 232.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -15139,7 +15139,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 225.5,
+        "total": 223.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -15277,7 +15277,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 224.5,
+        "total": 225.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -15346,7 +15346,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 221.5,
+        "total": 220.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -15415,7 +15415,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 220.5,
+        "total": 221.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
