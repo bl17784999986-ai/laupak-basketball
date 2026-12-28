@@ -1,14 +1,14 @@
 {
   "meta": {
-    "updatedAt": "2026-12-28 19:58:39 +08:00",
+    "updatedAt": "2026-12-29 01:04:32 +08:00",
     "runner": "github-actions",
     "channelsOk": [
       "espn_nba_all"
     ],
     "channelsError": [],
     "stats": {
-      "addedMatches": 9,
-      "updatedOdds": 4,
+      "addedMatches": 0,
+      "updatedOdds": 13,
       "matchedScores": 12
     }
   },
@@ -16306,37 +16306,37 @@
         "homeRecord": "12-19",
         "sfOpen": true,
         "oddsSf": {
-          "away": 2.56,
-          "home": 1.36
+          "away": 2.34,
+          "home": 1.44
         },
         "initSpread": 0.0,
-        "spread": -4.5,
+        "spread": -3.5,
         "oddsSpread": {
           "away": 1.7,
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 223.5,
+        "total": 222.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
         },
         "sfcOdds": {
           "away": [
-            6.09,
-            8.83,
-            15.44,
-            32.5,
-            82.43,
+            5.78,
+            8.08,
+            13.6,
+            27.59,
+            67.42,
             99.0
           ],
           "home": [
-            4.98,
-            5.17,
-            6.46,
-            9.73,
-            17.65,
-            25.06
+            4.94,
+            5.33,
+            6.91,
+            10.8,
+            20.34,
+            30.5
           ]
         },
         "awayForm": [
@@ -16385,7 +16385,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 222.5,
+        "total": 221.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -16454,7 +16454,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 218.5,
+        "total": 219.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -16523,7 +16523,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 229.5,
+        "total": 231.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
