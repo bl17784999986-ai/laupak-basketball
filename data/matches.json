@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-30 22:37:04 +08:00",
+    "updatedAt": "2026-12-31 01:33:07 +08:00",
     "runner": "github-actions",
     "channelsOk": [
       "espn_nba_all"
@@ -17286,7 +17286,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 219.5,
+        "total": 218.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -17424,7 +17424,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 219.5,
+        "total": 221.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -17493,7 +17493,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 226.5,
+        "total": 225.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -17552,35 +17552,35 @@
         "homeRecord": "16-17",
         "sfOpen": true,
         "oddsSf": {
-          "away": 1.2,
-          "home": 3.46
+          "away": 1.16,
+          "home": 3.87
         },
         "initSpread": 0.0,
-        "spread": 7.5,
+        "spread": 8.5,
         "oddsSpread": {
           "away": 1.7,
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 221.5,
+        "total": 223.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
         },
         "sfcOdds": {
           "away": [
-            5.33,
-            4.94,
             5.53,
-            7.44,
-            12.08,
-            14.46
+            4.94,
+            5.33,
+            6.91,
+            10.8,
+            12.2
           ],
           "home": [
-            7.44,
-            12.08,
-            23.6,
-            55.56,
+            8.08,
+            13.6,
+            27.59,
+            67.42,
             99.0,
             99.0
           ]
