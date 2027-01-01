@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2027-01-02 02:02:45 +08:00",
+    "updatedAt": "2027-01-02 05:07:08 +08:00",
     "runner": "github-actions",
     "channelsOk": [
       "espn_nba_all"
@@ -18325,7 +18325,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 211.5,
+        "total": 213.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -18394,7 +18394,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 219.5,
+        "total": 217.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
@@ -18457,7 +18457,7 @@
           "home": null
         },
         "initSpread": 0.0,
-        "spread": 13.5,
+        "spread": 12.5,
         "oddsSpread": {
           "away": 1.7,
           "home": 1.7
@@ -18470,17 +18470,17 @@
         },
         "sfcOdds": {
           "away": [
-            7.44,
-            5.53,
-            4.94,
-            5.33,
             6.91,
-            5.73
+            5.33,
+            4.94,
+            5.53,
+            7.44,
+            6.58
           ],
           "home": [
-            13.6,
-            27.59,
-            67.42,
+            12.08,
+            23.6,
+            55.56,
             99.0,
             99.0,
             99.0
@@ -18601,7 +18601,7 @@
           "home": 1.7
         },
         "initTotal": 222.5,
-        "total": 225.5,
+        "total": 224.5,
         "oddsTotal": {
           "over": 1.7,
           "under": 1.7
